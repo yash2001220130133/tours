@@ -1,0 +1,138 @@
+{
+    "reviews": [
+        {
+            "id": 1,
+            "author": "Sarah M.",
+            "location": "California, USA",
+            "rating": 5,
+            "title": "Fabulous winter-vibes Lake Louise",
+            "content": "We very much enjoyed our tour with Neil whilst here in Banff. He was very friendly and extremely knowledgeable about the area, the wildlife, and the history. The views were absolutely breathtaking and the frozen Lake Louise was like something from a fairytale!",
+            "tourId": "discover-lake-louise-winter",
+            "date": "January 2026",
+            "source": "tripadvisor"
+        },
+        {
+            "id": 2,
+            "author": "James T.",
+            "location": "London, UK",
+            "rating": 5,
+            "title": "A must do trip",
+            "content": "Recently took this tour with guide Tim who was amazing. We made a number of stops at various lakes and points of interest. Tim's knowledge of the area was impressive and he really made the trip special. Highly recommend!",
+            "tourId": "moraine-lake-louise",
+            "date": "December 2025",
+            "source": "google"
+        },
+        {
+            "id": 3,
+            "author": "Emily R.",
+            "location": "Sydney, Australia",
+            "rating": 5,
+            "title": "Beautiful Tour of Wild Northern Journey parks",
+            "content": "Had the best hike experience with Spencer and Rachel, both of them were knowledgeable, fun, and took care of our group throughout the day. The trail was stunning and the gourmet lunch at the summit was a lovely touch!",
+            "tourId": "guided-signature-hikes",
+            "date": "August 2025",
+            "source": "tripadvisor"
+        },
+        {
+            "id": 4,
+            "author": "Michael K.",
+            "location": "Toronto, Canada",
+            "rating": 5,
+            "title": "Fun!",
+            "content": "It was beautiful! The sites visited were enjoyable and our guide was friendly, professional and informative. Perfect way to see the highlights of Wild Northern Journey if you're short on time. Would definitely book again!",
+            "tourId": "discover-banff-gondola",
+            "date": "October 2025",
+            "source": "google"
+        },
+        {
+            "id": 5,
+            "author": "Lisa P.",
+            "location": "New York, USA",
+            "rating": 5,
+            "title": "Worth the time and fee",
+            "content": "Tour guide very informative and added a personal touch. Scenery was awesome. Saw big horn sheep, white tail and mule deer, and even a moose! Best wildlife tour we've ever done.",
+            "tourId": "discover-banff-wildlife",
+            "date": "September 2025",
+            "source": "tripadvisor"
+        },
+        {
+            "id": 6,
+            "author": "David W.",
+            "location": "Chicago, USA",
+            "rating": 5,
+            "title": "Great half day tour",
+            "content": "What a great tour we had with Jake who was super knowledgeable, great fun and very professional. He knew all the best spots for photos and wildlife sightings. Exceeded our expectations!",
+            "tourId": "discover-banff-wildlife",
+            "date": "July 2025",
+            "source": "google"
+        },
+        {
+            "id": 7,
+            "author": "Anna S.",
+            "location": "Munich, Germany",
+            "rating": 5,
+            "title": "Unforgettable helicopter experience",
+            "content": "This was the highlight of our Canadian vacation! The views from the helicopter were absolutely incredible. Our pilot was professional and entertaining, pointing out glaciers and peaks along the way.",
+            "tourId": "helicopter-tour",
+            "date": "August 2025",
+            "source": "tripadvisor"
+        },
+        {
+            "id": 8,
+            "author": "Chris B.",
+            "location": "Vancouver, Canada",
+            "rating": 5,
+            "title": "Perfect family adventure",
+            "content": "Took the whole family on the whitewater rafting trip and it was amazing! The guides were incredibly safety-conscious while still making it exciting. Even our youngest (6 years old) had a blast!",
+            "tourId": "kananaskis-whitewater-rafting",
+            "date": "July 2025",
+            "source": "google"
+        },
+        {
+            "id": 9,
+            "author": "Patricia H.",
+            "location": "Boston, USA",
+            "rating": 5,
+            "title": "Magical winter sleigh ride",
+            "content": "Such a romantic and magical experience! The horses were beautiful, the scenery was stunning, and drinking hot cocoa while gliding through the snow was pure bliss. Perfect for couples!",
+            "tourId": "sleigh-ride",
+            "date": "February 2025",
+            "source": "tripadvisor"
+        },
+        {
+            "id": 10,
+            "author": "Robert L.",
+            "location": "Seattle, USA",
+            "rating": 5,
+            "title": "Best skiing shuttle ever",
+            "content": "The Kicking Horse shuttle was so convenient! No stress about driving in winter conditions, and we could relax on the way back after a great day on the slopes. Will definitely use again!",
+            "tourId": "kicking-horse-powder-express",
+            "date": "January 2025",
+            "source": "google"
+        }
+    ],
+    "stats": {
+        "totalReviews": 15000,
+        "averageRating": 4.9,
+        "tripadvisorRating": 5.0,
+        "googleRating": 4.9,
+        "yearsInBusiness": 25
+    },
+    "awards": [
+        {
+            "title": "Certificate of Excellence",
+            "organization": "TripAdvisor",
+            "year": "2025"
+        },
+        {
+            "title": "Travellers' Choice",
+            "organization": "TripAdvisor",
+            "year": "2024"
+        },
+        {
+            "title": "Top Rated Tour Company",
+            "organization": "Viator",
+            "year": "2024"
+        }
+    ]
+}

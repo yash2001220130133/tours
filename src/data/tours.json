@@ -1,0 +1,834 @@
+{
+    "tours": [
+        {
+            "id": "ultimate-banff-experience",
+            "title": "Ultimate Banff Experience – See Banff’s Top Highlights",
+            "description": "Experience the very best of Banff National Park in a single day with our Ultimate Banff Experience. Relax and enjoy 12 spectacular highlights.",
+            "longDescription": "Experience the very best of Banff National Park in a single day with our Ultimate Banff Experience. Relax and enjoy 12 spectacular highlights of the Rockies — from turquoise lakes and dramatic canyons to glaciers and breathtaking viewpoints — without worrying about driving or parking.",
+            "image": "https://images.unsplash.com/photo-1579546929518-9e396f3cc809?q=80&w=2070&auto=format&fit=crop",
+            "gallery": [
+                "https://images.unsplash.com/photo-1579546929518-9e396f3cc809?q=80&w=2070&auto=format&fit=crop",
+                "https://images.unsplash.com/photo-1563220464-969c3a3fe87d?q=80&w=2070&auto=format&fit=crop",
+                "https://images.unsplash.com/photo-1533243781156-5ea1152a537f?q=80&w=2070&auto=format&fit=crop",
+                "https://images.unsplash.com/photo-1605559424843-9e4c228bf1c2?q=80&w=1664&auto=format&fit=crop",
+                "https://images.unsplash.com/photo-1510525009512-ad7fc13eefab?q=80&w=2670&auto=format&fit=crop"
+            ],
+            "video": "https://www.youtube.com/embed/JkaxUblCGz0",
+            "duration": "10-12 Hours",
+            "ageRange": "All Ages",
+            "season": "Summer/Winter",
+            "price": 259,
+            "childPrice": 199,
+            "childAgeRange": "1 – 13",
+            "minPeople": 2,
+            "rating": 5.0,
+            "reviewCount": 245,
+            "category": "Shared Tours",
+            "featured": true,
+            "shortDescription": "Full-day tour covering 12 top highlights of Banff National Park.",
+            "whyChoose": [
+                "Exclusive Access to Moraine Lake (June–Oct): Skip the long lines and enjoy one of the world’s most photographed lakes in comfort.\nWinter Alternative: Visit Emerald Lake and the Natural Bridge in Yoho National Park, with frozen cascades and emerald reflections.",
+                "Expert Local Guides: Our friendly guides share fascinating stories, local history, and insider tips. They also help you take stunning photos throughout the day.",
+                "Wildlife Watching: You may see Spot black bears, grizzly bears, elk, deer, or mountain goats safely from the vehicle. (No feeding; safety first!)",
+                "Small-Group Comfort: Travel in a small group and enjoy personalized attention, a relaxed pace, and true Canadian hospitality.",
+                "All the Highlights in One Day: See Bow Falls, Lake Louise, Moraine Lake, Peyto Lake, Bow Lake, Johnston Canyon, Castle Mountain, Morant’s Curve, and more — the ultimate Rocky Mountain journey.",
+                "Convenient Pick-Ups: Start from Calgary, Canmore, or Banff and let us handle the driving so you can focus on the scenery."
+            ],
+            "included": [
+                "Pick-up and Drop-off service",
+                "National Park entry fee",
+                "Access to Lake Louise & Moraine Lake",
+                "Air-conditioned Comfortable transportation",
+                "Experienced local guides",
+                "Complimentary bottled water",
+                "Lots of fun and tons of unforgettable memories"
+            ],
+            "excluded": [
+                "Meals & beverages",
+                "Personal expenses",
+                "Travel insurance",
+                "Gratuities are highly welcomed"
+            ],
+            "itinerary": [
+                {
+                    "time": "06:15 - 07:45 AM",
+                    "title": "Morning Pick-Ups",
+                    "description": "Calgary → Canmore → Banff. Start your day stress-free with convenient pick-ups from Calgary, Canmore, and Banff. Sit back, relax, and enjoy a scenic drive into the heart of Banff National Park, beating the crowds and capturing stunning morning views.\n\nPickup Locations:\n📍 Calgary: 06:15 AM – Coast Calgary Hotel, 610 4 Ave SW\n📍 Canmore: 07:30 AM – Safeway Parking Lot\n📍 Banff: 07:45 AM – Train Station"
+                },
+                {
+                    "time": "08:00 - 08:10 AM",
+                    "title": "Bow Falls",
+                    "description": "Feel the power of Bow Falls, a wide cascading waterfall framed by forest and mountain views. A quick stop perfect for photos and soaking in Banff’s natural beauty."
+                },
+                {
+                    "time": "08:20 - 08:30 AM",
+                    "title": "Surprise Corner",
+                    "description": "Capture a stunning panorama of the Fairmont Banff Springs Hotel with the Bow River and mountains in the background."
+                },
+                {
+                    "time": "08:45 - 09:00 AM",
+                    "title": "Lake Minnewanka",
+                    "description": "Explore Banff’s largest lake with its deep blue waters and dramatic mountain backdrop."
+                },
+                {
+                    "time": "09:30 - 10:30 AM",
+                    "title": "Johnston Canyon",
+                    "description": "Walk through this scenic canyon with waterfalls, cliffs, and turquoise pools. Ample time to explore the Lower Falls."
+                },
+                {
+                    "time": "11:00 - 11:10 AM",
+                    "title": "Castle Mountain Lookout",
+                    "description": "Admire the unique fortress-like shape of Castle Mountain from this classic highway viewpoint."
+                },
+                {
+                    "time": "11:20 - 11:30 AM",
+                    "title": "Morant’s Curve",
+                    "description": "Photograph one of Canada’s most famous railway curves, framed by winding tracks and towering peaks."
+                },
+                {
+                    "time": "11:45 - 12:30 PM",
+                    "title": "Lunch at Lake Louise Village",
+                    "description": "Enjoy free time for lunch at Lake Louise Village. Choose from cafés and restaurants."
+                },
+                {
+                    "time": "12:35 - 01:05 PM",
+                    "title": "Lake Louise",
+                    "description": "Marvel at the turquoise waters of Lake Louise, surrounded by glaciers and peaks."
+                },
+                {
+                    "time": "01:25 - 02:25 PM",
+                    "title": "Moraine Lake",
+                    "description": "Experience the iconic Valley of the Ten Peaks at Moraine Lake. Explore the Rockpile viewpoint. (Moraine Lake is only open from June 1st to October 15th. Will be replaced by Emerald Lake and Natural bridge when its closed)"
+                },
+                {
+                    "time": "02:50 - 03:00 PM",
+                    "title": "Crowfoot Glacier",
+                    "description": "View the striking Crowfoot Glacier from the roadside. Enjoy sweeping mountain views."
+                },
+                {
+                    "time": "03:20 - 03:50 PM",
+                    "title": "Peyto Lake",
+                    "description": "Take in the famous wolf-shaped Peyto Lake from its panoramic viewpoint. Its vibrant turquoise color is one of Banff’s most unforgettable sights."
+                },
+                {
+                    "time": "04:10 - 04:40 PM",
+                    "title": "Bow Lake",
+                    "description": "End the sightseeing portion at Bow Lake, a peaceful glacier-fed lake surrounded by dramatic peaks."
+                },
+                {
+                    "time": "05:45 - 08:00 PM",
+                    "title": "Return Journey",
+                    "description": "Banff: 05:45 – 06:00 PM\nCanmore: 06:30 PM\nCalgary: 07:45 – 08:00 PM"
+                }
+            ],
+            "bookingTerms": [
+                "All children aged 15 and under must be accompanied by a parent or legal guardian.",
+                "Parents/guardians are responsible for supervising their children throughout the tour.",
+                "Guests may be asked to present valid photo identification for verification purposes.",
+                "Guides may take photographs and videos for marketing and social media purposes.",
+                "Guests must always follow the instructions of their guides for safety reasons.",
+                "Wildlife: Must not feed or approach wildlife. Safe distance is mandatory.",
+                "Accessibility: Tours involve walking on trails/viewpoints. Assess fitness before joining.",
+                "Modifications: Itinerary may change due to weather, road conditions, or wildlife activity.",
+                "Cancellation: Refer to booking terms for refund eligibility."
+            ],
+            "faqs": [
+                {
+                    "q": "How long is the Ultimate Banff Experience Shared Tour?",
+                    "a": "Approximately 10–12 hours. Pickup 6:15-8:00 AM, drop-off 6:00-8:00 PM."
+                },
+                {
+                    "q": "How many people will be on the vehicle?",
+                    "a": "17-seater full-size vans or 7-seater SUVs depending on tour date."
+                },
+                {
+                    "q": "Can I bring luggage?",
+                    "a": "Small backpacks only. No large luggage permitted."
+                },
+                {
+                    "q": "What is the cancellation policy?",
+                    "a": "Full refund up to 72 hours before (7 days for groups)."
+                },
+                {
+                    "q": "Will I see wildlife?",
+                    "a": "Chance to spot bears, elk, deer, etc., but sightings are not guaranteed."
+                },
+                {
+                    "q": "How much walking is involved?",
+                    "a": "About half time on vehicle. Johnston Canyon involves a 1.1 km hike."
+                },
+                {
+                    "q": "How do I book and pay?",
+                    "a": "Book online or contact info@wildnorthernjourney.com."
+                },
+                {
+                    "q": "What should I bring?",
+                    "a": "Comfortable shoes, layers, jacket, camera, sunscreen, water bottle."
+                },
+                {
+                    "q": "Best time for Moraine Lake?",
+                    "a": "June 1 – October 10. Outside this, we visit Emerald Lake and Natural Bridge."
+                },
+                {
+                    "q": "Is lunch included?",
+                    "a": "No, but we stop at Lake Louise Village for cafes/restaurants."
+                }
+            ]
+        },
+        {
+            "id": "three-national-parks-epic-day",
+            "title": "Three National Parks, One Epic Day",
+            "description": "Discover the breathtaking beauty of Banff, Yoho, and Kootenay National Parks on this all-inclusive, small-group tour.",
+            "longDescription": "Discover the breathtaking beauty of Banff, Yoho, and Kootenay National Parks on this all-inclusive, small-group tour. In a single day, you’ll experience Moraine Lake, Lake Louise, Marble Canyon, Minnewanka Lake, Emerald lake, Takakkaw Falls and even some hidden picture-perfect spots along the way!\n\nThis tour is perfect for Instagrammers, TikTokers, and nature lovers, with endless opportunities to capture stunning photos of turquoise lakes, dramatic waterfalls, and majestic mountain peaks.",
+            "image": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=1920",
+            "gallery": [
+                "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=1920",
+                "https://images.unsplash.com/photo-1510525009512-ad7fc13eefab?w=1920"
+            ],
+            "duration": "9-11 Hours",
+            "ageRange": "All Ages",
+            "season": "all",
+            "price": 249,
+            "childPrice": 199,
+            "childAgeRange": "1 – 13",
+            "minPeople": 4,
+            "rating": 5.0,
+            "reviewCount": 182,
+            "category": "Shared Tours",
+            "featured": true,
+            "shortDescription": "Experience Banff, Yoho, and Kootenay National Parks in one day.",
+            "whyChoose": [
+                "Exclusive Access: Since 2023, Moraine Lake Road is closed to public driving, but your tour includes special access and admission fees.",
+                "Small-Group Experience: Travel in a comfortable premium van with a maximum of 12–14 guests and enjoy personalized attention from an experienced local guide.",
+                "Seasonal Itinerary: This tour operates year-round. From October 15 to June 1, Moraine Lake is replaced with Johnston Canyon for an equally stunning winter adventure.",
+                "Perfect for Everyone: Ideal for first-time visitors, couples, families, and solo travelers, this 9–11 hour guided adventure combines the best of Banff’s turquoise lakes and Yoho’s dramatic waterfalls in one unforgettable day.",
+                "Convenient Pick-Ups: Start from Calgary, Canmore, or Banff and let us handle the driving so you can focus on the scenery.",
+                "Affordable & Hassle-Free: Capture world-famous scenery in comfort, all starting from just CAD $189 per person."
+            ],
+            "included": [
+                "Pick-up and Drop-off service",
+                "National Park entry fee",
+                "Access to Lake Louise & Moraine Lake",
+                "Air-conditioned Comfortable transportation",
+                "Experienced local guides",
+                "Complimentary bottled water",
+                "Lots of fun and tons of unforgettable memories"
+            ],
+            "excluded": [
+                "Meals & beverages",
+                "Personal expenses",
+                "Travel insurance",
+                "Gratuities are highly welcomed"
+            ],
+            "itinerary": [
+                {
+                    "time": "06:15 - 07:45 AM",
+                    "title": "Morning Pick-Ups",
+                    "description": "Calgary → Canmore → Banff. Begin your Rockies adventure stress-free with convenient pick-ups."
+                },
+                {
+                    "time": "08:00 - 08:10 AM",
+                    "title": "Bow Falls",
+                    "description": "Admire the cascading Bow Falls, framed by lush forest and mountain scenery."
+                },
+                {
+                    "time": "08:25 - 08:35 AM",
+                    "title": "Surprise Corner",
+                    "description": "Capture a postcard-worthy view of the Fairmont Banff Springs Hotel."
+                },
+                {
+                    "time": "09:00 - 09:20 AM",
+                    "title": "Lake Minnewanka",
+                    "description": "Take a leisurely walk along the shoreline of Banff’s largest lake."
+                },
+                {
+                    "time": "10:10 - 10:35 AM",
+                    "title": "Marble Canyon",
+                    "description": "Explore the rushing waters and unique rock formations of Marble Canyon. Short walking trails make it perfect for photos."
+                },
+                {
+                    "time": "11:15 - 11:55 AM",
+                    "title": "Lake Louise",
+                    "description": "Marvel at the turquoise waters of Lake Louise, surrounded by glaciers and majestic peaks."
+                },
+                {
+                    "time": "12:15 - 01:15 PM",
+                    "title": "Moraine Lake",
+                    "description": "Experience the iconic Valley of the Ten Peaks. Hike the Rockpile viewpoint and capture epic photos."
+                },
+                {
+                    "time": "01:30 - 02:30 PM",
+                    "title": "Lunch Break",
+                    "description": "Relax and enjoy lunch at Samson Mall. Choose from a variety of local cafés and restaurants and recharge."
+                },
+                {
+                    "time": "02:50 - 03:20 PM",
+                    "title": "Takakkaw Falls",
+                    "description": "Admire one of Canada’s tallest waterfalls plunging dramatically from the Rockies."
+                },
+                {
+                    "time": "03:50 - 04:20 PM",
+                    "title": "Emerald Lake",
+                    "description": "Walk along the turquoise waters of Emerald Lake, surrounded by forested peaks."
+                },
+                {
+                    "time": "04:30 - 04:40 PM",
+                    "title": "Natural Bridge",
+                    "description": "See the dramatic rock formation carved by the Kicking Horse River."
+                },
+                {
+                    "time": "05:40 - 06:00 PM",
+                    "title": "Mount Norquay Lookout",
+                    "description": "Enjoy sweeping views of Banff town, surrounding mountains, and valley scenery."
+                },
+                {
+                    "time": "06:15 - 06:20 PM",
+                    "title": "Banff Town Photo Stop",
+                    "description": "Capture charming photos of Banff town with the mountains in the background."
+                },
+                {
+                    "time": "06:20 PM - 08:00 PM",
+                    "title": "Return Journey",
+                    "description": "Banff: 06:20 PM\nCanmore: 07:00 PM\nCalgary: 08:00 PM"
+                }
+            ],
+            "bookingTerms": [
+                "All children aged 15 and under must be accompanied by a parent or legal guardian.",
+                "Parents/guardians are responsible for supervising their children throughout the tour.",
+                "Guests may be asked to present valid photo identification for verification purposes.",
+                "Guides may take photographs and videos for marketing and social media purposes.",
+                "Guests must always follow the instructions of their guides for safety reasons.",
+                "Wildlife: Must not feed or approach wildlife. Safe distance is mandatory.",
+                "Accessibility: Tours involve walking on trails/viewpoints. Assess fitness before joining.",
+                "Modifications: Itinerary may change due to weather, road conditions, or wildlife activity.",
+                "Cancellation: Refer to booking terms for refund eligibility."
+            ],
+            "faqs": [
+                {
+                    "q": "How long is the Three National Parks tour?",
+                    "a": "The full tour lasts approximately 10–12 hours, depending on weather and road conditions."
+                },
+                {
+                    "q": "How many people will be on the vehicle?",
+                    "a": "We operate 17-seater full-size vans and 7-seater SUVs depending on group size."
+                },
+                {
+                    "q": "Can I bring luggage?",
+                    "a": "Guests are welcome to bring a small backpack for personal items. Large luggage is not permitted."
+                },
+                {
+                    "q": "What is the cancellation policy?",
+                    "a": "You may cancel or modify your booking up to 72 hours before the tour for a full refund."
+                },
+                {
+                    "q": "Will I see wildlife?",
+                    "a": "There is a chance to spot wildlife such as bears, elk, deer, or mountain goats, but sightings are not guaranteed."
+                },
+                {
+                    "q": "How much walking is involved?",
+                    "a": "About half time on vehicle. Marble Canyon involves a 900 meter hike."
+                },
+                {
+                    "q": "How do I book and pay?",
+                    "a": "Book online through our website or contact us at info@wildnorthernjourney.com."
+                },
+                {
+                    "q": "What should I bring?",
+                    "a": "Comfortable shoes, layers, jacket, camera, sunscreen, and refillable water bottle."
+                },
+                {
+                    "q": "When is the best time to visit Moraine Lake?",
+                    "a": "Moraine Lake is open June 1 – October 10. Outside this period, we visit Bow Lake and Peyto Lake."
+                },
+                {
+                    "q": "Is lunch included?",
+                    "a": "Lunch is not included, but your guide will schedule a stop at Lake Louise Village."
+                }
+            ]
+        },
+        {
+            "id": "icefields-peaks-winter",
+            "title": "Icefields & Peaks: Winter Edition | Wild Northern Journey",
+            "description": "Discover the Canadian Rockies at their wintery best on this full-day shared tour from Calgary, Banff, and Canmore along the iconic Icefields Parkway.",
+            "longDescription": "Discover the Canadian Rockies at their wintery best on this full-day shared tour from Calgary, Banff, and Canmore along the iconic Icefields Parkway. Perfect for winter travelers, photographers, couples, and families, this tour takes you through frozen lakes, glittering glaciers, and snow-covered peaks in a single unforgettable day.\n\nStart your adventure at Abraham Lake, famous for its frozen methane bubbles — a rare natural phenomenon and dream spot for photography.",
+            "image": "https://images.unsplash.com/photo-1548588078-43d7890f62e6?q=80&w=2072&auto=format&fit=crop",
+            "gallery": [
+                "https://images.unsplash.com/photo-1548588078-43d7890f62e6?q=80&w=2072&auto=format&fit=crop",
+                "https://images.unsplash.com/photo-1621217646532-6a84dd87271e?q=80&w=1974&auto=format&fit=crop",
+                "https://images.unsplash.com/photo-1498962325372-df7592b21703?q=80&w=2070&auto=format&fit=crop"
+            ],
+            "duration": "10-12 Hours",
+            "ageRange": "All Ages",
+            "season": "winter",
+            "price": 259,
+            "childPrice": 199,
+            "childAgeRange": "1 – 13",
+            "minPeople": 4,
+            "rating": 5.0,
+            "reviewCount": 128,
+            "category": "Shared Tours",
+            "featured": true,
+            "shortDescription": "Full-day tour of Abraham Lake ice bubbles and Icefields Parkway.",
+            "whyChoose": [
+                "Iconic frozen lakes and glaciers, perfect for photography",
+                "Optional Walk-through Johnston Canyon’s frozen waterfalls (daylight permitting)",
+                "Morant’s Curve and Castle Mountain Viewpoint for more breathtaking winter scenery",
+                "Travel in a heated SUV or van with a maximum of 14 guests",
+                "World-famous ice bubbles of Abraham Lake"
+            ],
+            "included": [
+                "Pick-up and Drop-off service",
+                "National Park entry fee",
+                "Ice cleats for traction and safety",
+                "Heated Comfortable transportation",
+                "Experienced local guides",
+                "Complimentary bottled water",
+                "Lots of fun and tons of unforgettable memories"
+            ],
+            "excluded": [
+                "Meals & beverages",
+                "Personal expenses",
+                "Travel insurance",
+                "Gratuities are highly welcomed"
+            ],
+            "itinerary": [
+                {
+                    "time": "06:15 - 07:45 AM",
+                    "title": "Pickup",
+                    "description": "Calgary → Canmore → Banff. Start your epic winter Rockies journey with convenient morning pickups."
+                },
+                {
+                    "time": "10:15 - 10:55 AM",
+                    "title": "Abraham Lake",
+                    "description": "Start the tour at the world-famous Abraham Lake, known for its frozen methane bubbles. Safely walk on the ice with guidance."
+                },
+                {
+                    "time": "11:30 - 11:40 AM",
+                    "title": "Howse Pass Viewpoint",
+                    "description": "Admire sweeping views of the Icefields Parkway and the surrounding snow-covered valleys."
+                },
+                {
+                    "time": "12:10 - 12:50 PM",
+                    "title": "Peyto Lake",
+                    "description": "Experience the iconic wolf-shaped lake transformed into a winter wonderland."
+                },
+                {
+                    "time": "01:00 - 01:20 PM",
+                    "title": "Bow Lake",
+                    "description": "Enjoy peaceful reflections on the frozen lake beneath Crowfoot Mountain."
+                },
+                {
+                    "time": "01:25 - 01:40 PM",
+                    "title": "Crowfoot Glacier",
+                    "description": "Take in the shimmering ice and glacial formations of Crowfoot Glacier."
+                },
+                {
+                    "time": "02:10 - 02:50 PM",
+                    "title": "Lunch at Samson Mall",
+                    "description": "Recharge with lunch at Samson Mall, Lake Louise Village."
+                },
+                {
+                    "time": "03:00 - 03:30 PM",
+                    "title": "Lake Louise",
+                    "description": "Explore Lake Louise, frozen and serene, framed by towering peaks."
+                },
+                {
+                    "time": "Daylight Permitting",
+                    "title": "Optional Stops",
+                    "description": "Morant’s Curve, Castle Mountain Viewpoint, or Johnston Canyon Frozen Waterfalls."
+                },
+                {
+                    "time": "05:45 - 08:00 PM",
+                    "title": "Return Journey",
+                    "description": "Banff: 05:45 – 06:00 PM\nCanmore: 06:30 PM\nCalgary: 07:30 – 08:00 PM"
+                }
+            ],
+            "bookingTerms": [
+                "All children aged 15 and under must be accompanied by a parent or legal guardian.",
+                "Parents/guardians are responsible for supervising their children throughout the tour.",
+                "Guests may be asked to present valid photo identification for verification purposes.",
+                "Guides may take photographs and videos for marketing and social media purposes.",
+                "Guests must always follow the instructions of their guides for safety reasons.",
+                "Wildlife: Must not feed or approach wildlife. Safe distance is mandatory.",
+                "Accessibility: Tours involve walking on trails/viewpoints. Assess fitness before joining.",
+                "Modifications: Itinerary may change due to weather, road conditions, or wildlife activity.",
+                "Cancellation: Refer to booking terms for refund eligibility."
+            ],
+            "faqs": [
+                {
+                    "q": "How long is the Icefields & Peaks: Winter Edition tour?",
+                    "a": "Approximately 10–12 hours. Pickup 6:15-8:00 AM, drop-off 6:00-8:00 PM."
+                },
+                {
+                    "q": "How many people will be on the vehicle?",
+                    "a": "17-seater full-size vans or 7-seater SUVs depending on group size."
+                },
+                {
+                    "q": "Can I bring luggage?",
+                    "a": "Small backpacks only. No large luggage permitted."
+                },
+                {
+                    "q": "What is the cancellation policy?",
+                    "a": "Full refund up to 72 hours before (7 days for groups)."
+                },
+                {
+                    "q": "Will I see wildlife?",
+                    "a": "Chance to spot bears, elk, deer, etc., but sightings are not guaranteed."
+                },
+                {
+                    "q": "When does this tour operate?",
+                    "a": "December 1 to April 30, depending on road and weather conditions."
+                },
+                {
+                    "q": "How do I book and pay?",
+                    "a": "Book online through our website or contact us at info@wildnorthernjourney.com."
+                },
+                {
+                    "q": "What should I wear?",
+                    "a": "Dress in warm layers, waterproof outerwear, gloves, and insulated boots."
+                },
+                {
+                    "q": "Are the ice bubbles guaranteed?",
+                    "a": "Visibility depends on ice clarity and snow, but sightings are highly likely."
+                },
+                {
+                    "q": "Is lunch included?",
+                    "a": "No, but we stop at Lake Louise Village for cafes/restaurants."
+                }
+            ]
+        },
+        {
+            "id": "discover-lake-louise-winter",
+            "title": "Discover Lake Louise and Yoho in Winter",
+            "description": "Experience the stunning winter wonderland of Lake Louise and Yoho National Park. Marvel at frozen waterfalls, snow-covered peaks, and pristine alpine lakes.",
+            "longDescription": "Join us for an unforgettable journey through the heart of the Canadian Rockies in winter.",
+            "image": "https://images.unsplash.com/photo-1609825488888-3a766db05542?w=800",
+            "gallery": [
+                "https://images.unsplash.com/photo-1609825488888-3a766db05542?w=800",
+                "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=800"
+            ],
+            "duration": "7 Hours",
+            "ageRange": "All Ages",
+            "season": "winter",
+            "price": 189,
+            "rating": 4.9,
+            "reviewCount": 342,
+            "category": "Winter Outdoor Adventures",
+            "featured": true,
+            "shortDescription": "Frozen waterfalls and snow-capped peaks await you",
+            "highlights": [
+                "Frozen Lake Louise viewpoint",
+                "Takakkaw Falls (frozen)",
+                "Natural Bridge in winter"
+            ],
+            "included": [
+                "Hotel pickup and drop-off",
+                "Expert local guide",
+                "Hot chocolate and snacks"
+            ]
+        },
+        {
+            "id": "kicking-horse-powder-express",
+            "title": "Kicking Horse Powder Express",
+            "description": "Ski one of Canada's premier ski resorts with convenient transportation from Banff.",
+            "longDescription": "Get ready for an epic day on the slopes at Kicking Horse Mountain Resort.",
+            "image": "https://images.unsplash.com/photo-1551698618-1dfe5d97d256?w=800",
+            "gallery": [
+                "https://images.unsplash.com/photo-1551698618-1dfe5d97d256?w=800"
+            ],
+            "duration": "12 Hours",
+            "ageRange": "All Ages",
+            "season": "winter",
+            "price": 79,
+            "rating": 4.8,
+            "reviewCount": 218,
+            "category": "Skiing",
+            "featured": true,
+            "shortDescription": "Legendary powder skiing at Kicking Horse Resort",
+            "highlights": [
+                "4,133 acres of skiable terrain",
+                "Legendary powder conditions"
+            ],
+            "included": [
+                "Round-trip transportation",
+                "Free WiFi on bus"
+            ]
+        },
+        {
+            "id": "discover-banff-wildlife",
+            "title": "Discover Wild Northern Journey & Its Wildlife",
+            "description": "Explore Banff's most scenic spots while searching for wildlife like elk, deer, and bears.",
+            "longDescription": "Embark on a journey through Wild Northern Journey National Park's most beautiful landscapes.",
+            "image": "https://images.unsplash.com/photo-1485201543483-f06c8d2a8fb4?w=800",
+            "gallery": [
+                "https://images.unsplash.com/photo-1485201543483-f06c8d2a8fb4?w=800"
+            ],
+            "duration": "3 Hours",
+            "ageRange": "All Ages",
+            "season": "all",
+            "price": 99,
+            "rating": 4.9,
+            "reviewCount": 567,
+            "category": "Sightseeing & Wildlife Tours",
+            "featured": true,
+            "shortDescription": "Spot elk, deer, and bears with expert guides",
+            "highlights": [
+                "Expert naturalist guides",
+                "Premium wildlife spotting gear"
+            ],
+            "included": [
+                "Hotel pickup and drop-off",
+                "Professional guide"
+            ]
+        },
+        {
+            "id": "discover-banff-gondola",
+            "title": "Discover Wild Northern Journey Tour with Gondola",
+            "description": "Combine a comprehensive Wild Northern Journey tour with a thrilling gondola ride.",
+            "longDescription": "Experience the best of Wild Northern Journey in one comprehensive tour!",
+            "image": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800",
+            "gallery": [
+                "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800"
+            ],
+            "duration": "5.5 Hours",
+            "ageRange": "All Ages",
+            "season": "all",
+            "price": 179,
+            "rating": 4.8,
+            "reviewCount": 421,
+            "category": "Sightseeing & Wildlife Tours",
+            "featured": true,
+            "shortDescription": "Gondola ride with 360-degree mountain views",
+            "highlights": [
+                "Wild Northern Journey Gondola ride included",
+                "360-degree mountain views"
+            ],
+            "included": [
+                "Hotel pickup and drop-off",
+                "Wild Northern Journey Gondola ticket"
+            ]
+        },
+        {
+            "id": "moraine-lake-louise",
+            "title": "Moraine Lake & Lake Louise",
+            "description": "Visit two of the most photographed lakes in the world.",
+            "longDescription": "Prepare to be amazed by the turquoise waters of Moraine Lake and Lake Louise.",
+            "image": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=800",
+            "gallery": [
+                "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=800"
+            ],
+            "duration": "4.25 Hours",
+            "ageRange": "All Ages",
+            "season": "summer",
+            "price": 129,
+            "rating": 5.0,
+            "reviewCount": 892,
+            "category": "Sightseeing & Wildlife Tours",
+            "featured": true,
+            "shortDescription": "Visit two of the world's most photographed lakes",
+            "highlights": [
+                "Moraine Lake viewing",
+                "Lake Louise exploration"
+            ],
+            "included": [
+                "Hotel pickup and drop-off",
+                "Expert guide"
+            ]
+        },
+        {
+            "id": "kananaskis-whitewater-rafting",
+            "title": "Kananaskis Whitewater Rafting",
+            "description": "Experience thrilling Class II-III rapids on the beautiful Kananaskis River.",
+            "longDescription": "Get your adrenaline pumping on this exciting whitewater rafting adventure!",
+            "image": "https://images.unsplash.com/photo-1530866495561-507c9faab2ed?w=800",
+            "gallery": [
+                "https://images.unsplash.com/photo-1530866495561-507c9faab2ed?w=800"
+            ],
+            "duration": "4 Hours",
+            "ageRange": "5+",
+            "season": "summer",
+            "price": 149,
+            "rating": 4.9,
+            "reviewCount": 445,
+            "category": "Outdoor Adventures",
+            "featured": true,
+            "shortDescription": "Thrilling Class II-III rapids on Kananaskis River",
+            "highlights": [
+                "Class II-III rapids",
+                "All equipment provided"
+            ],
+            "included": [
+                "Transportation from Banff",
+                "Professional river guide"
+            ]
+        },
+        {
+            "id": "ice-walk-johnston-canyon",
+            "title": "Johnston Canyon Icewalk",
+            "description": "Explore the magical frozen wonderland of Johnston Canyon.",
+            "longDescription": "Discover the magic of Johnston Canyon transformed into a winter wonderland.",
+            "image": "https://images.unsplash.com/photo-1414609245224-afa02bfb3fda?w=800",
+            "gallery": [
+                "https://images.unsplash.com/photo-1414609245224-afa02bfb3fda?w=800"
+            ],
+            "duration": "4 Hours",
+            "ageRange": "6+",
+            "season": "winter",
+            "price": 99,
+            "rating": 4.9,
+            "reviewCount": 567,
+            "category": "Winter Outdoor Adventures",
+            "featured": true,
+            "shortDescription": "Explore frozen waterfalls in Johnston Canyon",
+            "highlights": [
+                "Frozen waterfall viewing",
+                "Ice cleats provided"
+            ],
+            "included": [
+                "Transportation from Banff",
+                "Professional guide"
+            ]
+        },
+        {
+            "id": "guided-signature-hikes",
+            "title": "Guided Signature Hikes",
+            "description": "Join our expert guides for a full-day hiking adventure.",
+            "longDescription": "Discover the magic of the Canadian Rockies on foot.",
+            "image": "https://images.unsplash.com/photo-1551632811-561732d1e306?w=800",
+            "gallery": [
+                "https://images.unsplash.com/photo-1551632811-561732d1e306?w=800"
+            ],
+            "duration": "7 Hours",
+            "ageRange": "13+",
+            "season": "summer",
+            "price": 199,
+            "rating": 4.9,
+            "reviewCount": 312,
+            "category": "Outdoor Adventures",
+            "featured": true,
+            "shortDescription": "Full-day hiking adventure with expert guides",
+            "highlights": [
+                "Multiple trail options",
+                "Gourmet trail lunch included"
+            ],
+            "included": [
+                "Hotel pickup and drop-off",
+                "Certified hiking guide"
+            ]
+        },
+        {
+            "id": "snowshoeing-marble-canyon",
+            "title": "Snowshoeing Adventure in Marble Canyon",
+            "description": "Explore the deep, snow-covered chasms of Marble Canyon on this guided snowshoeing tour.",
+            "longDescription": "Step into a winter wonderland with our guided snowshoeing tour through Marble Canyon in Kootenay National Park. Walk across deep layers of snow and bridge crossings that offer spectacular views of the frozen canyon below.",
+            "image": "https://images.unsplash.com/photo-1547623646-95e2697b045e?w=800",
+            "gallery": [
+                "https://images.unsplash.com/photo-1547623646-95e2697b045e?w=800"
+            ],
+            "duration": "4 Hours",
+            "ageRange": "8+",
+            "season": "winter",
+            "price": 109,
+            "rating": 4.8,
+            "reviewCount": 156,
+            "category": "Winter Outdoor Adventures",
+            "featured": true,
+            "shortDescription": "Guided snowshoeing through frozen Marble Canyon",
+            "highlights": [
+                "Easy to moderate snowshoeing",
+                "Frozen waterfall views"
+            ],
+            "included": [
+                "Snowshoes and poles",
+                "Hot chocolate & cookies",
+                "Professional guide",
+                "Hotel pickup"
+            ]
+        },
+        {
+            "id": "banff-evening-wildlife",
+            "title": "Banff Evening Wildlife Safari",
+            "description": "Join us at dusk to spot Banff’s most iconic wildlife when they are most active.",
+            "longDescription": "As the sun sets over the Rockies, the wildlife comes out to play. Join our expert guides on a bus tour through wildlife corridors to spot elk, deer, coyotes, and maybe even a bear or moose.",
+            "image": "https://images.unsplash.com/photo-1534996901848-b4bdce2069cb?w=800",
+            "gallery": [
+                "https://images.unsplash.com/photo-1534996901848-b4bdce2069cb?w=800"
+            ],
+            "duration": "2.5 Hours",
+            "ageRange": "All Ages",
+            "season": "all",
+            "price": 85,
+            "rating": 4.7,
+            "reviewCount": 312,
+            "category": "Sightseeing & Wildlife Tours",
+            "featured": true,
+            "shortDescription": "Evening bus tour for best wildlife spotting opportunities",
+            "highlights": [
+                "Whistle-stop tours of wildlife hotspots",
+                "95% success rate for sightings",
+                "Learn about local ecology"
+            ],
+            "included": [
+                "Hotel pickup and drop-off",
+                "Binoculars rental",
+                "Professional guide"
+            ]
+        }
+    ],
+    "categories": [
+        {
+            "id": "shared-tours",
+            "name": "Shared Tours",
+            "icon": "users",
+            "image": "https://images.unsplash.com/photo-1516912481808-3406841bd33c?w=800"
+        },
+        {
+            "id": "private-tours",
+            "name": "Private Tours",
+            "icon": "star",
+            "image": "https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=800"
+        },
+        {
+            "id": "winter-outdoor-adventures",
+            "name": "Winter Outdoor Adventures",
+            "icon": "snowflake",
+            "image": "https://images.unsplash.com/photo-1516912481808-3406841bd33c?w=800"
+        },
+        {
+            "id": "outdoor-adventures",
+            "name": "Outdoor Adventures",
+            "icon": "mountain",
+            "image": "https://images.unsplash.com/photo-1551632811-561732d1e306?w=800"
+        },
+        {
+            "id": "helicopter-tours",
+            "name": "Helicopter Tours",
+            "icon": "plane",
+            "image": "https://images.unsplash.com/photo-1474302770737-173ee21bab63?w=800"
+        },
+        {
+            "id": "sightseeing-wildlife",
+            "name": "Sightseeing & Wildlife Tours",
+            "icon": "camera",
+            "image": "https://images.unsplash.com/photo-1485201543483-f06c8d2a8fb4?w=800"
+        },
+        {
+            "id": "luxury-experiences",
+            "name": "Luxury Experiences",
+            "icon": "star",
+            "image": "https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=800"
+        },
+        {
+            "id": "skiing",
+            "name": "Skiing",
+            "icon": "mountain-snow",
+            "image": "https://images.unsplash.com/photo-1551698618-1dfe5d97d256?w=800"
+        },
+        {
+            "id": "sleigh-rides",
+            "name": "Sleigh Rides",
+            "icon": "gift",
+            "image": "https://images.unsplash.com/photo-1517299321609-52687d1bc55a?w=800"
+        }
+    ]
+}

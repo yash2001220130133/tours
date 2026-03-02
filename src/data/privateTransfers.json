@@ -1,0 +1,214 @@
+{
+    "transfers": [
+        {
+            "slug": "calgary-to-banff",
+            "title": "Calgary to Banff/Canmore Private Transfer",
+            "tag": "Calgary to Banff/Canmore",
+            "heroImage": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?q=80&w=2070&auto=format&fit=crop",
+            "price": 599,
+            "description": "Travel in comfort with our reliable and fully private transfer service between Calgary, Calgary International Airport (YYC), Canmore, and Banff. We provide convenient door-to-door pickup and drop-off from your preferred location, ensuring a smooth and stress-free journey.",
+            "secondaryDesc": "Our private vehicle comfortably accommodates up to 9 guests with luggage, or up to 14 guests without luggage. Perfect for families, corporate groups, or small private parties seeking a personalized and relaxed travel experience.",
+            "included": [
+                "Private transportation in a comfortable, spacious vehicle",
+                "Professional licensed driver-guide with local insights",
+                "Door-to-door pickup and drop-off",
+                "Luggage assistance",
+                "Complimentary bottled water"
+            ],
+            "notIncluded": [
+                "Meals and personal expenses",
+                "Gratuities are not included. Tipping is optional and always appreciated for excellent service."
+            ],
+            "overview": {
+                "duration": "Approximately 1.5 to 2.5 hours",
+                "meetingPoint": "Calgary, Calgary International Airport (YYC), Canmore, or Banff",
+                "cancellations": "Full refund outside of 10 days",
+                "groupSize": "Up to 9 guests with luggage (14 guests without luggage)"
+            },
+            "pickupInfo": "Your driver will meet you at the location of your choice. If you would like a more specific pickup time than your booking shows, please let us know in advance. For Calgary Airport (YYC) pickups, your driver will contact you on the number provided to confirm the exact meeting point on the day of your transfer.",
+            "cancellationPolicy": "Customers can receive a full refund if they cancel at least 10 days before the tour start date. Cancellations made within 10 days of the tour are non-refundable. To cancel or inquire about your booking, please contact us by phone. No-shows will be charged the full tour price.",
+            "guestPreferences": "Please let us know your preferred pickup time, any flight details (if applicable), and any special requirements like booster seats during checkout.",
+            "privacyPolicy": "Your privacy is important to us. Personal details provided during booking are used solely for service coordination and are handled in accordance with our data protection guidelines.",
+            "directions": [
+                {
+                    "name": "Calgary to Banff/Canmore"
+                },
+                {
+                    "name": "Banff/Canmore to Calgary"
+                }
+            ],
+            "gallery": [
+                "https://images.unsplash.com/photo-1506744038136-46273834b3fb",
+                "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b"
+            ]
+        },
+        {
+            "slug": "calgary-to-lake-louise",
+            "title": "Calgary to Lake Louise Private Transfer",
+            "tag": "Calgary to Lake Louise",
+            "heroImage": "https://images.unsplash.com/photo-1503614472-8c93d56e92ce?q=80&w=2011&auto=format&fit=crop",
+            "price": 699,
+            "description": "Travel in comfort with our reliable and fully private transfer service between Calgary, Calgary International Airport (YYC), and Lake Louise. We provide convenient door-to-door pickup and drop-off from your preferred location, ensuring a smooth and stress-free journey.",
+            "secondaryDesc": "Our private vehicle comfortably accommodates up to 9 guests with luggage, or up to 14 guests without luggage. Perfect for families, corporate groups, or small private parties seeking a personalized and relaxed travel experience.",
+            "included": [
+                "Private transportation in a comfortable, spacious vehicle",
+                "Professional licensed driver-guide with local insights",
+                "Door-to-door pickup and drop-off",
+                "Luggage assistance",
+                "Complimentary bottled water"
+            ],
+            "notIncluded": [
+                "Meals and personal expenses",
+                "Gratuities for the driver/guide (optional and appreciated for excellent service)"
+            ],
+            "overview": {
+                "duration": "Approximately 2 to 2.5 hours",
+                "meetingPoint": "Calgary, Calgary International Airport (YYC), or Lake Louise area",
+                "cancellations": "Full refund outside of 10 days",
+                "groupSize": "Up to 9 guests with luggage (14 guests without luggage)"
+            },
+            "pickupInfo": "Your driver will meet you at your preferred location. If you would like a more specific pickup time than your booking shows, please let us know in advance. For Calgary Airport (YYC) pickups, your driver will contact you on the number provided to confirm the exact meeting point.",
+            "cancellationPolicy": "Customers can receive a full refund if they cancel at least 10 days before the tour start date. Cancellations made within 10 days are non-refundable. To cancel or inquire about your booking, please contact us by phone. No-shows will be charged the full tour price.",
+            "guestPreferences": "Please provide any specific pickup time preferences and infant/child seat requirements during the checkout process.",
+            "privacyPolicy": "We value your privacy. Your information is used only to facilitate your transfer and improve our services.",
+            "directions": [
+                {
+                    "name": "Calgary to Lake Louise"
+                },
+                {
+                    "name": "Lake Louise to Calgary"
+                }
+            ],
+            "gallery": [
+                "https://images.unsplash.com/photo-1503614472-8c93d56e92ce",
+                "https://images.unsplash.com/photo-1472396961693-142e6e269027"
+            ]
+        },
+        {
+            "slug": "calgary-to-golden",
+            "title": "Calgary to Golden Private Transfer",
+            "tag": "Calgary to Golden",
+            "heroImage": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?q=80&w=2070&auto=format&fit=crop",
+            "price": 999,
+            "description": "Travel in comfort with our reliable and fully private transfer service between Calgary, Calgary International Airport (YYC), and Golden. We provide convenient door-to-door pickup and drop-off from your preferred location, ensuring a smooth and stress-free journey.",
+            "secondaryDesc": "Our private vehicle comfortably accommodates up to 9 guests with luggage, or up to 14 guests without luggage. Perfect for families, corporate groups, or small private parties seeking a personalized and relaxed travel experience.",
+            "included": [
+                "Private transportation in a comfortable, spacious vehicle",
+                "Professional licensed driver-guide with local insights",
+                "Door-to-door pickup and drop-off",
+                "Luggage assistance",
+                "Complimentary bottled water"
+            ],
+            "notIncluded": [
+                "Meals and personal expenses",
+                "Gratuities for the driver/guide (optional and appreciated for excellent service)"
+            ],
+            "overview": {
+                "duration": "Approximately 3 to 4 hours",
+                "meetingPoint": "Calgary or Golden",
+                "cancellations": "Full refund outside of 10 days",
+                "groupSize": "Up to 9 guests with luggage (14 guests without luggage)"
+            },
+            "pickupInfo": "Your driver will meet you at your preferred location. If you would like a more specific pickup time than your booking shows, please let us know in advance. For Calgary Airport (YYC) pickups, your driver will contact you on the number provided to confirm the exact meeting point.",
+            "cancellationPolicy": "Customers can receive a full refund if they cancel at least 10 days before the tour start date. Cancellations made within 10 days are non-refundable. To cancel or inquire about your booking, please contact us by phone. No-shows will be charged the full tour price.",
+            "guestPreferences": "Kindly mention any equipment (skis, bikes, etc.) or child seating needs when booking your transfer to Golden.",
+            "privacyPolicy": "All personal data is encrypted and used solely for managing your travel arrangements.",
+            "directions": [
+                {
+                    "name": "Calgary to Golden"
+                },
+                {
+                    "name": "Golden to Calgary"
+                }
+            ],
+            "gallery": [
+                "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b",
+                "https://images.unsplash.com/photo-1454496522488-7a8e488e8606"
+            ]
+        },
+        {
+            "slug": "calgary-banff-to-jasper",
+            "title": "Calgary/Banff to Jasper Private Transfer",
+            "tag": "Calgary/Banff to Jasper",
+            "heroImage": "https://images.unsplash.com/photo-1483921020237-2ff51e8e4b22?q=80&w=2070&auto=format&fit=crop",
+            "price": 1199,
+            "description": "Travel in comfort with our reliable and fully private transfer service between Calgary, Calgary International Airport (YYC), Banff, and Jasper. We provide convenient door-to-door pickup and drop-off from your preferred location, ensuring a smooth and stress-free journey.",
+            "secondaryDesc": "Our private vehicle comfortably accommodates up to 9 guests with luggage, or up to 14 guests without luggage. For a scenic adventure, upgrade to a full-day Private Icefields Parkway Tour.",
+            "included": [
+                "Private transportation in a comfortable, spacious vehicle",
+                "Professional licensed driver-guide with local insights",
+                "Door-to-door pickup and drop-off",
+                "Luggage assistance",
+                "Complimentary bottled water"
+            ],
+            "notIncluded": [
+                "Meals and personal expenses",
+                "Gratuities for the driver/guide (optional and appreciated for excellent service)"
+            ],
+            "overview": {
+                "duration": "Approximately 4 to 5 hours",
+                "meetingPoint": "Calgary, Calgary International Airport (YYC), Banff or Jasper",
+                "cancellations": "Full refund outside of 10 days",
+                "groupSize": "Up to 9 guests with luggage (14 guests without luggage)"
+            },
+            "pickupInfo": "Your driver will meet you at your preferred location. For Calgary Airport (YYC) pickups, your driver will contact you on the number provided to confirm the exact meeting point.",
+            "cancellationPolicy": "Customers can receive a full refund if they cancel at least 10 days before the tour start date. Cancellations made within 10 days are non-refundable. To cancel or inquire about your booking, please contact us by phone. No-shows will be charged the full tour price.",
+            "guestPreferences": "Please specify if you'll be starting in Calgary or Banff and any stops you'd like to make along the way.",
+            "privacyPolicy": "We are committed to protecting your personal information. Data is only shared with essential service personnel.",
+            "directions": [
+                {
+                    "name": "Calgary/Banff to Jasper"
+                },
+                {
+                    "name": "Jasper to Calgary/Banff"
+                }
+            ],
+            "gallery": [
+                "https://images.unsplash.com/photo-1483921020237-2ff51e8e4b22",
+                "https://images.unsplash.com/photo-1470770841072-f978cf4d019e"
+            ]
+        },
+        {
+            "slug": "calgary-banff-to-revelstoke-panorama",
+            "title": "Calgary/Banff to Revelstoke/Panorama Private Transfer",
+            "tag": "Calgary/Banff to Revelstoke/Panorama",
+            "heroImage": "https://images.unsplash.com/photo-1472396961693-142e6e269027?q=80&w=2070&auto=format&fit=crop",
+            "price": 1099,
+            "description": "Travel in comfort with our reliable and fully private transfer service between Calgary, Calgary International Airport (YYC), Banff, and Revelstoke/Panorama. We provide convenient door-to-door pickup and drop-off from your preferred location, ensuring a smooth and stress-free journey.",
+            "secondaryDesc": "Our private vehicle comfortably accommodates up to 9 guests with luggage, or up to 14 guests without luggage. Enjoy a smooth, door-to-door journey with a professional driver-guide who can share local insights and tips along the way.",
+            "included": [
+                "Private transportation in a comfortable, spacious vehicle",
+                "Professional licensed driver-guide with local insights",
+                "Door-to-door pickup and drop-off",
+                "Luggage assistance",
+                "Complimentary bottled water"
+            ],
+            "notIncluded": [
+                "Meals and personal expenses",
+                "Gratuities for the driver/guide (optional and appreciated for excellent service)"
+            ],
+            "overview": {
+                "duration": "Approximately 4 to 5 hours",
+                "meetingPoint": "Calgary, Calgary International Airport (YYC), Banff, Revelstoke/Panorama, Radium or nearby",
+                "cancellations": "Full refund outside of 10 days",
+                "groupSize": "Up to 9 guests with luggage (14 guests without luggage)"
+            },
+            "pickupInfo": "Your driver will meet you at your preferred location. For Calgary Airport (YYC) pickups, your driver will contact you on the number provided to confirm the exact meeting point.",
+            "cancellationPolicy": "Customers can receive a full refund if they cancel at least 10 days before the tour start date. Cancellations made within 10 days are non-refundable. To cancel or inquire about your booking, please contact us by phone. No-shows will be charged the full tour price.",
+            "guestPreferences": "Please mention your exact destination (Revelstoke, Panorama, or Radium) and any specific luggage requirements.",
+            "privacyPolicy": "Your data is handled securely to ensure a seamless travel experience.",
+            "directions": [
+                {
+                    "name": "Calgary/Banff to Revelstoke/Panorama"
+                },
+                {
+                    "name": "Revelstoke/Panorama to Calgary/Banff"
+                }
+            ],
+            "gallery": [
+                "https://images.unsplash.com/photo-1472396961693-142e6e269027",
+                "https://images.unsplash.com/photo-1506905925346-21bda4d32df4"
+            ]
+        }
+    ]
+}
